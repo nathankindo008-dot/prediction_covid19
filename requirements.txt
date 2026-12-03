@@ -1,6 +1,15 @@
+# Manipulation de donnees / Data handling
 numpy
 pandas
+openpyxl          # lecture du dataset .xlsx
+
+# Modelisation / Modelling
+scikit-learn      # indispensable : pipelines, SVM, RandomForest, AdaBoost, KNN, GridSearch
+scipy
+
+# Visualisation
 matplotlib
 seaborn
-scipy
+
+# Notebooks
 jupyter
